@@ -4,11 +4,11 @@ www.git-tower.com
 # GIT CHEAT SHEET
 fournova
 ## CREATE
-Clone an existing repository
+**Clone an existing repository**
 $ git clone ssh://user@domain.com/repo.git
-Create a new local repository
+**Create a new local repository**
 $ git init
-LOCAL CHANGES
+## LOCAL CHANGES
 Changed files in your working directory
 $ git status
 Changes to tracked files
@@ -24,14 +24,14 @@ $ git commit
 Change the last commit
 Don‘t amend published commits!
 $ git commit --amend
-COMMIT HISTORY
+## COMMIT HISTORY
 Show all commits, starting with newest
 $ git log
 Show changes over time for a specific file
 $ git log -p <file>
 Who changed what and when in <file>
 $ git blame <file>
-BRANCHES & TAGS
+## BRANCHES & TAGS
 List all existing branches
 $ git branch -av
 Switch HEAD branch
@@ -46,7 +46,7 @@ Delete a local branch
 $ git branch -d <branch>
 Mark the current commit with a tag
 $ git tag <tag-name>
-UPDATE & PUBLISH
+## UPDATE & PUBLISH
 List all currently configured remotes
 $ git remote -v
 Show information about a remote
@@ -65,7 +65,7 @@ Delete a branch on the remote
 $ git branch -dr <remote/branch>
 Publish your tag s
 $ git push --tags
-MERGE & REBASE
+## MERGE & REBASE
 Merge <branch> into your current HEAD
 $ git merge <branch>
 Rebase your current HEAD onto <branch>
