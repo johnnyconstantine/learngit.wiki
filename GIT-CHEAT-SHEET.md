@@ -1,12 +1,17 @@
 Version control with Git - made easy
 30-day free trial available at
+
 www.git-tower.com
+
 # GIT CHEAT SHEET
 fournova
 ## CREATE
 **Clone an existing repository**
+
 $ git clone ssh://user@domain.com/repo.git
+
 **Create a new local repository**
+
 $ git init
 ## LOCAL CHANGES
 Changed files in your working directory
