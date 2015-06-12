@@ -82,7 +82,7 @@ Use your editor to manually solve conflicts
 and (after resolving) mark file as resolved
 $ git add <resolved-file>
 $ git rm <resolved-file>
-UNDO
+## UNDO
 Discard all local changes in your working
 directory
 $ git reset --hard HEAD
@@ -105,7 +105,7 @@ VERSION CONTROL
 www.git-tower.com
 fournova
 Version control with Git - made easy
-COMMIT RELATED CHANGES
+## COMMIT RELATED CHANGES
 A commit should be a wrapper for related
 changes. For example, fixing two different
 bugs should produce two separate commits.
@@ -115,7 +115,7 @@ them back if something went wrong.
 With tools like the staging area and the ability
 to stage only parts of a file, Git makes it
 easy to create very granular commits.
-COMMIT OFTEN
+## COMMIT OFTEN
 Committing often keeps your commits small
 and, again, helps you commit only related
 changes. Moreover, it allows you to share your
@@ -125,7 +125,7 @@ regularly and avoid having merge conflicts.
 Having few large commits and sharing them
 rarely, in contrast, makes it hard to solve
 conflicts.
-DON‘T COMMIT HALF-DONE WORK
+## DON‘T COMMIT HALF-DONE WORK
 You should only commit code when it‘s
 completed. This doesn‘t mean you have
 to complete a whole, large feature before
@@ -138,7 +138,7 @@ end of the day. If you‘re tempted to commit
 just because you need a clean working copy
 (to check out a branch, pull in changes, etc.)
 consider using Git‘s «Stash» feature instead.
-TEST CODE BEFORE YOU COMMIT
+## TEST CODE BEFORE YOU COMMIT
 Resist the temptation to commit something
 that you «think» is completed. Test it
 thoroughly to make sure it really is completed
@@ -148,7 +148,7 @@ local repository only requires you to forgive
 yourself, having your code tested is even more
 important when it comes to pushing/sharing
 your code with others.
-WRITE GOOD COMMIT MESSAGES
+## WRITE GOOD COMMIT MESSAGES
 Begin your message with a short summary of
 your changes (up to 50 characters as a guideline).
 Separate it from the following body
@@ -162,8 +162,7 @@ Use the imperative, present tense («change»,
 not «changed» or «changes») to be consistent
 with generated messages from commands
 like git merge.
-VERSION CONTROL IS NOT
-A BACKUP SYSTEM
+## VERSION CONTROL IS NOT A BACKUP SYSTEM
 Having your files backed up on a remote
 server is a nice side effect of having a version
 control system. But you should not use your
@@ -171,7 +170,7 @@ VCS like it was a backup system. When doing
 version control, you should pay attention to
 committing semantically (see «related changes
 ») - you shouldn‘t just cram in files.
-USE BRANCHES
+## USE BRANCHES
 Branching is one of Git‘s most powerful
 features - and this is not by accident: quick
 and easy branching was a central requirement
@@ -180,7 +179,7 @@ to help you avoid mixing up different lines
 of development. You should use branches
 extensively in your development workflows:
 for new features, bug fixes, ideas…
-AGREE ON A WORKFLOW
+## AGREE ON A WORKFLOW
 Git lets you pick from a lot of different workflows:
 long-running branches, topic branches,
 merge or rebase, git-flow… Which one
@@ -191,10 +190,10 @@ importantly) on your and your teammates‘
 personal preferences. However you choose to
 work, just make sure to agree on a common
 workflow that everyone follows.
-HELP & DOCUMENTATION
+## HELP & DOCUMENTATION
 Get help on the command line
 $ git help <command>
-FREE ONLINE RESOURCES
+## FREE ONLINE RESOURCES
 http://www.git-tower.com/learn
 http://rogerdudler.github.io/git-guide/
 http://www.git-scm.org/
